@@ -1,0 +1,74 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DATA 303 Assignment 7 SP26</title>
+    <style>
+        body {
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif
+        }
+        h1 {
+            text-align: center;
+            font-size: 51px;
+            margin-bottom: 15px;
+        }
+        h2 {
+            font-weight: normal;
+            text-align: center;
+            margin: 0px;
+        }
+        h3 {
+            text-align: center;
+            font-size: 30px;
+            margin-top: 50px;
+            margin-bottom: 20px;
+        }
+        .container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        iframe {
+            max-width: 100%;
+            width: 1050px;
+            height: 800px;
+            border: none;
+        }
+        .donut {
+            max-width: 100%;
+            width: 1525px;
+            height: 590px;
+        }
+        .scatter {
+            max-width: 100%;
+            height: 720px;
+            width: 1025px;
+        }
+        .map {
+            max-width: 100%;
+            width: 675px;
+            height: 950px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Interacting with Data Assignment 1</h1>
+    <h2>Josephine Lee and True Yuen</h2>
+    
+    <div class="container">
+        <h3>Part 1: Indigenous Populations in Canada</h3>
+        <iframe class="map" src="map.html"></iframe>
+    </div>
+
+    <div class="container">
+        <h3>Part 2: Mental Health and Social/Socioeconomic Factors</h3>
+        <iframe class="scatter" src="scatter.html"></iframe>
+    </div>
+
+    <div class="container">
+        <h3>Part 4: Top Three Canadian Provinces by Indigenous Proportions</h3>
+        <iframe class="donut" src="subplots.html"></iframe>
+    </div>
+</body>
+</html>
